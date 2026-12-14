@@ -113,4 +113,12 @@ midpoint-lab/
    official midPoint Quick Start documentation).
 5. Create the three CSV resources (file paths `/data/hr.csv`, `/data/erp_accounts.csv`,
    `/data/vpn_accounts.csv`), or import the files from `config/` via
-   *Configuration →
+   *Configuration → Import object*. The resource OIDs in `config/roles.xml` must be
+   replaced with the OIDs of your own resources.
+6. Run the import task on the HR resource.
+
+## What I would add next
+
+- Leaver automation (deactivation and revocation of access)
+- Access reviews (certification campaigns)
+- Integration with Microsoft Entra ID
