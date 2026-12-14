@@ -1,0 +1,10 @@
+empId,firstName,lastName,department,title,status
+1001,Olena,Koval,Finance,Accountant,active
+1002,Ihor,Melnyk,IT,Sysadmin,active
+1003,Marta,Bondar,Sales,Manager,active
+1004,Andrii,Shevchuk,Finance,Financial Analyst,active
+1005,Iryna,Tkachenko,HR,HR Specialist,active
+1006,Taras,Kravets,IT,Developer,active
+1007,Sofiia,Lysenko,Sales,Sales Representative,active
+1008,Dmytro,Hnatiuk,IT,Helpdesk,terminated
+

@@ -1,0 +1,59 @@
+<objects xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+         xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3">
+  <role>
+    <name>Employee</name>
+    <description>Base role: VPN access for everyone</description>
+    <inducement>
+      <construction>
+        <resourceRef oid="49624ab0-ccc9-4cbd-90c1-36a81d20e2f3" type="ResourceType"/>
+        <kind>account</kind>
+        <intent>default</intent>
+      </construction>
+    </inducement>
+  </role>
+  <role>
+    <name>Finance User</name>
+    <description>ERP access: finance</description>
+    <inducement>
+      <construction>
+        <resourceRef oid="8fddaf4e-5ad9-46a6-baf2-a36cbe04bdb2" type="ResourceType"/>
+        <kind>account</kind>
+        <intent>default</intent>
+        <attribute>
+          <ref>ri:accessLevel</ref>
+          <outbound>
+            <expression>
+              <value>finance</value>
+            </expression>
+          </outbound>
+        </attribute>
+      </construction>
+    </inducement>
+  </role>
+  <role>
+    <name>IT Admin</name>
+    <description>ERP access: admin, plus VPN</description>
+    <inducement>
+      <construction>
+        <resourceRef oid="8fddaf4e-5ad9-46a6-baf2-a36cbe04bdb2" type="ResourceType"/>
+        <kind>account</kind>
+        <intent>default</intent>
+        <attribute>
+          <ref>ri:accessLevel</ref>
+          <outbound>
+            <expression>
+              <value>admin</value>
+            </expression>
+          </outbound>
+        </attribute>
+      </construction>
+    </inducement>
+    <inducement>
+      <construction>
+        <resourceRef oid="49624ab0-ccc9-4cbd-90c1-36a81d20e2f3" type="ResourceType"/>
+        <kind>account</kind>
+        <intent>default</intent>
+      </construction>
+    </inducement>
+  </role>
+</objects>
